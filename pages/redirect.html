@@ -1,0 +1,70 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TaskFlow – All Tasks</title>
+    <link rel="stylesheet" href="./css/redirect.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+    </style>
+  </head>
+  <body class="dark-mode">
+    <div class="top-nav">
+      <div class="name" id="nameTop">Sami</div>
+      <button class="logoutTopBtn" id="logoutTopBtn" onclick="logoutFunc()"><i class="fas fa-sign-out-alt"></i></button>
+    </div>
+    <!-- bottom nav  -->
+     <div class="bottom-nav">
+       <a href="./redirect.html" class="active"><i class="fas fa-home"></i></a>
+        <a href="./createTask.html"><i class="fas fa-plus"></i></a>
+        <a href="./profile.html"><i class="fas fa-user"></i></a>
+        <a href="./settings.html" ><i class="fas fa-cog"></i></a>
+     </div>
+    <!-- SIDEBAR -->
+   <aside class="sidebar">
+      <div class="logo">TaskFlow</div>
+      <div class="menu">
+        <a href="./redirect.html" class="active">Home</a>
+        <a href="./createTask.html">Create Task</a>
+        <a href="./profile.html">My Profile</a>
+        <a href="./settings.html" >Settings</a>
+      </div>
+      <div class="user-section">
+        <div class="username" id="sidebar-username">Muhammad Sami Shaikh</div>
+        <a href="#" class="logout"style="color: red !important;" onclick="logoutFunc()">Logout</a>
+      </div>
+    </aside>
+    <!-- MAIN -->
+    <main>
+        <!-- NAME + TIMER IN ONE ROW -->
+      <div class="header-row">
+        <div class="greeting" ><h1 >Hello, <span id="greeting"></span></h1></div>
+        <div class="timer-ui"><span id="hourSpan">00</span>: <span id="minutesSpan">00</span> <span id="formatSpan"></span></div>
+      </div>
+      <!-- ALL TASKS -->
+      <div class="all-tasks">
+        <h2>All Tasks</h2>
+        <table class="task-table">
+          <thead>
+            <tr>
+              <th style="border-top-left-radius: 8px;">Task Name</th>
+              <th>Description</th>
+              <th>Due Date</th>
+              <th >Priority</th>
+              <th style="border-top-right-radius: 8px;">Delete</th>
+            </tr>
+          </thead>
+          <tbody id="tbody">
+
+            
+            <!-- Add more rows as needed -->
+          </tbody>
+        </table>
+      </div>
+    </main>
+    <script src="./js/redirect.js"></script>
+        <script>
+    </script>
+    <script src="../app.js"></script>
+  </body>
+</html>

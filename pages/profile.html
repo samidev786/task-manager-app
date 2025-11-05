@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TaskFlow – My Profile</title>
+    <link rel="stylesheet" href="./css/profile.css">
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body>
+        <div class="top-nav">
+      <div class="name" id="nameTop">Sami</div>
+      <button class="logoutTopBtn" id="logoutTopBtn" onclick="logoutFunc()"><i class="fas fa-sign-out-alt"></i></button>
+    </div>
+    <!-- bottom nav  -->
+     <div class="bottom-nav">
+       <a href="./redirect.html"><i class="fas fa-home"></i></a>
+        <a href="./createTask.html"><i class="fas fa-plus"></i></a>
+        <a href="./profile.html" class="active"><i class="fas fa-user"></i></a>
+        <a href="./settings.html" ><i class="fas fa-cog"></i></a>
+     </div>
+     <!-- SIDEBAR -->
+   <aside class="sidebar">
+      <div class="logo">TaskFlow</div>
+      <div class="menu">
+        <a href="./redirect.html" >Home</a>
+        <a href="./createTask.html">Create Task</a>
+        <a href="./profile.html" class="active">My Profile</a>
+        <a href="./settings.html" >Settings</a>
+      </div>
+      <div class="user-section">
+        <div class="username" id="sidebar-username">Muhammad Sami Shaikh</div>
+        <a href="#" class="logout"style="color: red !important;" onclick="logoutFunc()">Logout</a>
+      </div>
+    </aside>
+    <!-- MAIN -->
+    <main>
+
+      <!-- PROFILE -->
+      <div class="profile">
+        <h2>My Profile</h2>
+        <div class="info-group">
+          <label>Username</label>
+          <div class="value" id="profile-username">Sami</div>
+        </div>
+        <div class="info-group">
+          <label>Email</label>
+          <div class="value" id="profile-email">sami@example.com</div>
+        </div>
+        <div class="info-group">
+          <label>Password</label>
+          <div class="value password-value" id="profile-password">********</div>
+        </div>
+      </div>
+    </main>
+    <script src="./js/profile.js"></script>
+        <script>
+           </script>
+    <script src="../app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,76 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TaskFlow – Create Task</title>
+    <link rel="stylesheet" href="./css/createTask.css">
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body>
+        <div class="top-nav">
+      <div class="name" id="nameTop">Sami</div>
+      <button class="logoutTopBtn" id="logoutTopBtn" onclick="logoutFunc()"><i class="fas fa-sign-out-alt"></i></button>
+    </div>
+    <!-- bottom nav  -->
+     <div class="bottom-nav">
+       <a href="./redirect.html"><i class="fas fa-home"></i></a>
+        <a href="./createTask.html" class="active"><i class="fas fa-plus"></i></a>
+        <a href="./profile.html"><i class="fas fa-user"></i></a>
+        <a href="./settings.html" ><i class="fas fa-cog"></i></a>
+     </div>
+      <!-- SIDEBAR -->
+   <aside class="sidebar">
+      <div class="logo">TaskFlow</div>
+      <div class="menu">
+        <a href="./redirect.html" >Home</a>
+        <a href="./createTask.html" class="active">Create Task</a>
+        <a href="./profile.html">My Profile</a>
+        <a href="./settings.html" >Settings</a>
+      </div>
+      <div class="user-section">
+        <div class="username" id="sidebar-username">Muhammad Sami Shaikh</div>
+        <a href="#" class="logout"style="color: red !important;" onclick="logoutFunc()">Logout</a>
+      </div>
+    </aside>
+    <!-- MAIN -->
+    <main>
+      <!-- CREATE TASK FORM -->
+      <div class="create-task">
+        <h2>Create New Task</h2>
+        <form>
+          <div class="form-group">
+            <label for="task-name">Task Name</label>
+            <input
+              type="text"
+              id="task-name"
+              placeholder="Enter task name"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="description">Description</label>
+            <textarea
+              id="description"
+              placeholder="Describe the task"
+            ></textarea>
+          </div>
+          <div class="form-group">
+            <label for="due-date">Due Date</label>
+            <input type="date" id="due-date" required />
+          </div>
+          <div class="form-group">
+            <label for="priority">Priority</label>
+            <select id="priority">
+              <option value="low">Low</option>
+              <option value="medium">Medium</option>
+              <option value="high">High</option>
+            </select>
+          </div>
+          <button type="submit" class="submit-btn" id="createBtn">Create Task</button>
+        </form>
+      </div>
+    </main>
+    <script src="./js/create.js"></script>
+    <script src="../app.js"></script>
+  </body>
+</html>

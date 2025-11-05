@@ -1,0 +1,89 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TaskFlow – Settings</title>
+    <link rel="stylesheet" href="./css/settings.css">
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body>
+        <div class="top-nav">
+      <div class="name" id="nameTop">Sami</div>
+      <button class="logoutTopBtn" id="logoutTopBtn" onclick="logoutFunc()"><i class="fas fa-sign-out-alt"></i></button>
+    </div>
+    <!-- bottom nav  -->
+     <div class="bottom-nav">
+       <a href="./redirect.html" ><i class="fas fa-home"></i></a>
+        <a href="./createTask.html"><i class="fas fa-plus"></i></a>
+        <a href="./profile.html"><i class="fas fa-user"></i></a>
+        <a href="./settings.html" class="active" ><i class="fas fa-cog"></i></a>
+     </div>
+     <!-- SIDEBAR -->
+   <aside class="sidebar">
+      <div class="logo">TaskFlow</div>
+      <div class="menu">
+        <a href="./redirect.html">Home</a>
+        <a href="./createTask.html">Create Task</a>
+        <a href="./profile.html">My Profile</a>
+        <a href="./settings.html" class="active" >Settings</a>
+      </div>
+      <div class="user-section">
+        <div class="username" id="sidebar-username">Muhammad Sami Shaikh</div>
+        <a href="#" class="logout"style="color: red !important;" onclick="logoutFunc()">Logout</a>
+      </div>
+    </aside>
+    <!-- MAIN -->
+    <main>
+      <!-- NAME + TIMER IN ONE ROW -->
+
+      <!-- SETTINGS -->
+      <div class="settings">
+        <h2>Settings</h2>
+        <div class="section">
+          <h3>Profile</h3>
+          <div class="form-group">
+            <label for="user-name">Name</label>
+            <input
+              type="text"
+              placeholder="Enter your name"
+              id="settingsUnameInput"
+            />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              placeholder="Enter your email"
+              id="settingsEmailInput"
+            />
+          </div>
+        </div>
+        <div class="section">
+          <h3>Theme</h3>
+         <select id="theme-format">
+              <option value="light">light</option>
+              <option value="dark" >dark</option>
+        </select>
+        </div>
+        <div class="section">
+          <h3>Other</h3>
+          <div class="form-group">
+             <div onclick="delAccountFunc();" id="delAccountBtn" style="width: fit-content;margin-bottom: 1.5rem;font-weight: 600;border: none;" >Delete Account</div>
+            <label for="timer-format">Timer Format</label>
+            <select id="timer-format">
+              <option value="12hr" selected>12-Hour</option>
+              <option value="24hr" >24-Hour</option>
+            </select>
+          </div>
+        </div>
+        <button class="save-btn" id="saveChangesBtn">Save Changes</button>
+      </div>
+    </main>
+
+
+<script src="./js/settings.js"></script>
+    <script>
+     </script>
+    <script src="../app.js"></script>
+  </body>
+</html>
